@@ -1,0 +1,732 @@
+review,sentiment
+really good product,Positive
+normal quality product,Neutral
+very poor quality,Negative
+product quality is good,Positive
+product is acceptable,Neutral
+bad service,Negative
+service was very good,Positive
+okay for the price,Neutral
+product was bad,Negative
+really good product,Positive
+average experience,Neutral
+product quality was not good,Negative
+good quality product,Positive
+product works as expected,Neutral
+product was bad,Negative
+good quality product,Positive
+quality is average,Neutral
+product delivered late,Negative
+amazing quality,Positive
+product is okay,Neutral
+product was bad,Negative
+product quality is good,Positive
+nothing special about the product,Neutral
+completely disappointed,Negative
+happy with the product,Positive
+quality is average,Neutral
+product was bad,Negative
+service was very good,Positive
+average experience,Neutral
+bad service,Negative
+very good service,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+excellent product,Positive
+product is okay,Neutral
+product quality was not good,Negative
+good quality product,Positive
+okay for the price,Neutral
+service was terrible,Negative
+very good service,Positive
+neither good nor bad,Neutral
+worst product,Negative
+great experience,Positive
+service was fine,Neutral
+service was terrible,Negative
+very good service,Positive
+okay for the price,Neutral
+service was terrible,Negative
+product was good,Positive
+service was fine,Neutral
+completely disappointed,Negative
+good quality product,Positive
+normal quality product,Neutral
+very poor quality,Negative
+great experience,Positive
+service was fine,Neutral
+product delivered late,Negative
+good quality product,Positive
+product is acceptable,Neutral
+service was terrible,Negative
+great experience,Positive
+average experience,Neutral
+very poor quality,Negative
+service was very good,Positive
+product is okay,Neutral
+very poor quality,Negative
+product was good,Positive
+nothing special about the product,Neutral
+product delivered late,Negative
+product quality is good,Positive
+normal quality product,Neutral
+completely disappointed,Negative
+product quality is good,Positive
+okay for the price,Neutral
+product delivered late,Negative
+amazing quality,Positive
+okay for the price,Neutral
+product was bad,Negative
+good quality product,Positive
+product works as expected,Neutral
+poor experience,Negative
+happy with the product,Positive
+service was fine,Neutral
+completely disappointed,Negative
+really good product,Positive
+product is acceptable,Neutral
+not satisfied with the product,Negative
+great experience,Positive
+average experience,Neutral
+very poor quality,Negative
+good quality product,Positive
+product works as expected,Neutral
+service was terrible,Negative
+service was very good,Positive
+nothing special about the product,Neutral
+product quality was not good,Negative
+excellent product,Positive
+quality is average,Neutral
+poor experience,Negative
+product quality is good,Positive
+product is acceptable,Neutral
+very poor quality,Negative
+excellent product,Positive
+product works as expected,Neutral
+worst product,Negative
+product was good,Positive
+quality is average,Neutral
+product delivered late,Negative
+excellent product,Positive
+product is acceptable,Neutral
+bad service,Negative
+product quality is good,Positive
+average experience,Neutral
+not satisfied with the product,Negative
+good quality product,Positive
+neither good nor bad,Neutral
+completely disappointed,Negative
+really good product,Positive
+product is acceptable,Neutral
+worst product,Negative
+very good service,Positive
+nothing special about the product,Neutral
+worst product,Negative
+amazing quality,Positive
+product is okay,Neutral
+very poor quality,Negative
+amazing quality,Positive
+service was fine,Neutral
+not satisfied with the product,Negative
+great experience,Positive
+product works as expected,Neutral
+very poor quality,Negative
+great experience,Positive
+nothing special about the product,Neutral
+product quality was not good,Negative
+really good product,Positive
+average experience,Neutral
+bad service,Negative
+great experience,Positive
+nothing special about the product,Neutral
+very poor quality,Negative
+service was very good,Positive
+average experience,Neutral
+poor experience,Negative
+amazing quality,Positive
+service was fine,Neutral
+completely disappointed,Negative
+really good product,Positive
+average experience,Neutral
+product delivered late,Negative
+really good product,Positive
+nothing special about the product,Neutral
+bad service,Negative
+excellent product,Positive
+product works as expected,Neutral
+product was bad,Negative
+service was very good,Positive
+normal quality product,Neutral
+service was terrible,Negative
+excellent product,Positive
+neither good nor bad,Neutral
+completely disappointed,Negative
+really good product,Positive
+service was fine,Neutral
+poor experience,Negative
+good quality product,Positive
+average experience,Neutral
+worst product,Negative
+really good product,Positive
+product is okay,Neutral
+very poor quality,Negative
+really good product,Positive
+product works as expected,Neutral
+very poor quality,Negative
+amazing quality,Positive
+normal quality product,Neutral
+very poor quality,Negative
+product quality is good,Positive
+product works as expected,Neutral
+poor experience,Negative
+product quality is good,Positive
+product works as expected,Neutral
+product quality was not good,Negative
+product was good,Positive
+normal quality product,Neutral
+poor experience,Negative
+really good product,Positive
+service was fine,Neutral
+product was bad,Negative
+product was good,Positive
+service was fine,Neutral
+product was bad,Negative
+happy with the product,Positive
+product works as expected,Neutral
+service was terrible,Negative
+good quality product,Positive
+product is acceptable,Neutral
+product quality was not good,Negative
+amazing quality,Positive
+okay for the price,Neutral
+service was terrible,Negative
+service was very good,Positive
+product is okay,Neutral
+product quality was not good,Negative
+really good product,Positive
+okay for the price,Neutral
+product delivered late,Negative
+excellent product,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+amazing quality,Positive
+average experience,Neutral
+poor experience,Negative
+great experience,Positive
+product is okay,Neutral
+very poor quality,Negative
+product was good,Positive
+product works as expected,Neutral
+worst product,Negative
+product was good,Positive
+nothing special about the product,Neutral
+bad service,Negative
+amazing quality,Positive
+product is acceptable,Neutral
+poor experience,Negative
+excellent product,Positive
+normal quality product,Neutral
+product quality was not good,Negative
+happy with the product,Positive
+normal quality product,Neutral
+very poor quality,Negative
+amazing quality,Positive
+service was fine,Neutral
+worst product,Negative
+very good service,Positive
+product is acceptable,Neutral
+product delivered late,Negative
+really good product,Positive
+product is okay,Neutral
+worst product,Negative
+amazing quality,Positive
+service was fine,Neutral
+service was terrible,Negative
+really good product,Positive
+product works as expected,Neutral
+very poor quality,Negative
+great experience,Positive
+average experience,Neutral
+very poor quality,Negative
+amazing quality,Positive
+average experience,Neutral
+bad service,Negative
+great experience,Positive
+normal quality product,Neutral
+completely disappointed,Negative
+service was very good,Positive
+neither good nor bad,Neutral
+poor experience,Negative
+good quality product,Positive
+product is acceptable,Neutral
+product delivered late,Negative
+happy with the product,Positive
+quality is average,Neutral
+service was terrible,Negative
+excellent product,Positive
+quality is average,Neutral
+product was bad,Negative
+great experience,Positive
+neither good nor bad,Neutral
+completely disappointed,Negative
+really good product,Positive
+quality is average,Neutral
+completely disappointed,Negative
+happy with the product,Positive
+neither good nor bad,Neutral
+very poor quality,Negative
+great experience,Positive
+average experience,Neutral
+completely disappointed,Negative
+product quality is good,Positive
+normal quality product,Neutral
+product was bad,Negative
+great experience,Positive
+neither good nor bad,Neutral
+worst product,Negative
+very good service,Positive
+nothing special about the product,Neutral
+product was bad,Negative
+good quality product,Positive
+neither good nor bad,Neutral
+service was terrible,Negative
+product was good,Positive
+service was fine,Neutral
+poor experience,Negative
+happy with the product,Positive
+service was fine,Neutral
+service was terrible,Negative
+great experience,Positive
+normal quality product,Neutral
+product delivered late,Negative
+product quality is good,Positive
+normal quality product,Neutral
+product quality was not good,Negative
+really good product,Positive
+service was fine,Neutral
+product was bad,Negative
+really good product,Positive
+product is acceptable,Neutral
+product quality was not good,Negative
+good quality product,Positive
+product is okay,Neutral
+not satisfied with the product,Negative
+happy with the product,Positive
+nothing special about the product,Neutral
+service was terrible,Negative
+happy with the product,Positive
+quality is average,Neutral
+worst product,Negative
+excellent product,Positive
+product is acceptable,Neutral
+product quality was not good,Negative
+really good product,Positive
+service was fine,Neutral
+very poor quality,Negative
+excellent product,Positive
+average experience,Neutral
+very poor quality,Negative
+great experience,Positive
+product works as expected,Neutral
+not satisfied with the product,Negative
+service was very good,Positive
+product is okay,Neutral
+worst product,Negative
+product quality is good,Positive
+okay for the price,Neutral
+product quality was not good,Negative
+amazing quality,Positive
+service was fine,Neutral
+not satisfied with the product,Negative
+amazing quality,Positive
+neither good nor bad,Neutral
+bad service,Negative
+product quality is good,Positive
+product is okay,Neutral
+bad service,Negative
+service was very good,Positive
+okay for the price,Neutral
+bad service,Negative
+product quality is good,Positive
+product works as expected,Neutral
+not satisfied with the product,Negative
+very good service,Positive
+neither good nor bad,Neutral
+completely disappointed,Negative
+product quality is good,Positive
+product works as expected,Neutral
+completely disappointed,Negative
+very good service,Positive
+service was fine,Neutral
+product quality was not good,Negative
+happy with the product,Positive
+average experience,Neutral
+not satisfied with the product,Negative
+great experience,Positive
+nothing special about the product,Neutral
+poor experience,Negative
+really good product,Positive
+quality is average,Neutral
+poor experience,Negative
+product quality is good,Positive
+neither good nor bad,Neutral
+product quality was not good,Negative
+really good product,Positive
+okay for the price,Neutral
+product delivered late,Negative
+happy with the product,Positive
+product is acceptable,Neutral
+completely disappointed,Negative
+product quality is good,Positive
+product works as expected,Neutral
+product was bad,Negative
+really good product,Positive
+okay for the price,Neutral
+very poor quality,Negative
+service was very good,Positive
+neither good nor bad,Neutral
+bad service,Negative
+amazing quality,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+excellent product,Positive
+product is okay,Neutral
+product was bad,Negative
+very good service,Positive
+nothing special about the product,Neutral
+product was bad,Negative
+great experience,Positive
+product is okay,Neutral
+worst product,Negative
+amazing quality,Positive
+average experience,Neutral
+poor experience,Negative
+amazing quality,Positive
+service was fine,Neutral
+completely disappointed,Negative
+happy with the product,Positive
+product is okay,Neutral
+poor experience,Negative
+product quality is good,Positive
+normal quality product,Neutral
+service was terrible,Negative
+really good product,Positive
+product is acceptable,Neutral
+product was bad,Negative
+amazing quality,Positive
+neither good nor bad,Neutral
+not satisfied with the product,Negative
+very good service,Positive
+product is okay,Neutral
+completely disappointed,Negative
+really good product,Positive
+neither good nor bad,Neutral
+product delivered late,Negative
+really good product,Positive
+okay for the price,Neutral
+bad service,Negative
+great experience,Positive
+okay for the price,Neutral
+very poor quality,Negative
+excellent product,Positive
+average experience,Neutral
+poor experience,Negative
+good quality product,Positive
+nothing special about the product,Neutral
+product delivered late,Negative
+service was very good,Positive
+average experience,Neutral
+product was bad,Negative
+really good product,Positive
+product works as expected,Neutral
+product was bad,Negative
+product quality is good,Positive
+average experience,Neutral
+not satisfied with the product,Negative
+product was good,Positive
+normal quality product,Neutral
+bad service,Negative
+amazing quality,Positive
+product works as expected,Neutral
+worst product,Negative
+good quality product,Positive
+normal quality product,Neutral
+worst product,Negative
+product was good,Positive
+product works as expected,Neutral
+poor experience,Negative
+excellent product,Positive
+product is acceptable,Neutral
+not satisfied with the product,Negative
+great experience,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+product quality is good,Positive
+product works as expected,Neutral
+bad service,Negative
+product quality is good,Positive
+nothing special about the product,Neutral
+product was bad,Negative
+product quality is good,Positive
+product is acceptable,Neutral
+product was bad,Negative
+great experience,Positive
+product is okay,Neutral
+very poor quality,Negative
+very good service,Positive
+average experience,Neutral
+product quality was not good,Negative
+happy with the product,Positive
+product is acceptable,Neutral
+product delivered late,Negative
+amazing quality,Positive
+service was fine,Neutral
+product delivered late,Negative
+happy with the product,Positive
+neither good nor bad,Neutral
+product delivered late,Negative
+really good product,Positive
+product is okay,Neutral
+very poor quality,Negative
+great experience,Positive
+quality is average,Neutral
+completely disappointed,Negative
+amazing quality,Positive
+quality is average,Neutral
+service was terrible,Negative
+very good service,Positive
+normal quality product,Neutral
+worst product,Negative
+service was very good,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+really good product,Positive
+nothing special about the product,Neutral
+not satisfied with the product,Negative
+very good service,Positive
+neither good nor bad,Neutral
+not satisfied with the product,Negative
+very good service,Positive
+service was fine,Neutral
+bad service,Negative
+excellent product,Positive
+product is acceptable,Neutral
+completely disappointed,Negative
+happy with the product,Positive
+product works as expected,Neutral
+very poor quality,Negative
+product quality is good,Positive
+nothing special about the product,Neutral
+product was bad,Negative
+really good product,Positive
+product is okay,Neutral
+very poor quality,Negative
+service was very good,Positive
+product is acceptable,Neutral
+worst product,Negative
+product was good,Positive
+service was fine,Neutral
+product was bad,Negative
+good quality product,Positive
+product is okay,Neutral
+worst product,Negative
+good quality product,Positive
+normal quality product,Neutral
+very poor quality,Negative
+amazing quality,Positive
+neither good nor bad,Neutral
+not satisfied with the product,Negative
+product quality is good,Positive
+okay for the price,Neutral
+product quality was not good,Negative
+great experience,Positive
+normal quality product,Neutral
+service was terrible,Negative
+service was very good,Positive
+average experience,Neutral
+completely disappointed,Negative
+product quality is good,Positive
+product is acceptable,Neutral
+product was bad,Negative
+amazing quality,Positive
+okay for the price,Neutral
+poor experience,Negative
+good quality product,Positive
+quality is average,Neutral
+bad service,Negative
+happy with the product,Positive
+neither good nor bad,Neutral
+product quality was not good,Negative
+great experience,Positive
+neither good nor bad,Neutral
+poor experience,Negative
+happy with the product,Positive
+product is acceptable,Neutral
+not satisfied with the product,Negative
+very good service,Positive
+average experience,Neutral
+completely disappointed,Negative
+amazing quality,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+service was very good,Positive
+okay for the price,Neutral
+not satisfied with the product,Negative
+happy with the product,Positive
+product is acceptable,Neutral
+completely disappointed,Negative
+service was very good,Positive
+nothing special about the product,Neutral
+product delivered late,Negative
+product was good,Positive
+nothing special about the product,Neutral
+product delivered late,Negative
+really good product,Positive
+neither good nor bad,Neutral
+not satisfied with the product,Negative
+excellent product,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+great experience,Positive
+neither good nor bad,Neutral
+service was terrible,Negative
+good quality product,Positive
+product works as expected,Neutral
+very poor quality,Negative
+amazing quality,Positive
+service was fine,Neutral
+not satisfied with the product,Negative
+service was very good,Positive
+product is acceptable,Neutral
+not satisfied with the product,Negative
+product was good,Positive
+service was fine,Neutral
+very poor quality,Negative
+product was good,Positive
+quality is average,Neutral
+completely disappointed,Negative
+really good product,Positive
+okay for the price,Neutral
+completely disappointed,Negative
+very good service,Positive
+quality is average,Neutral
+poor experience,Negative
+happy with the product,Positive
+product is okay,Neutral
+very poor quality,Negative
+great experience,Positive
+normal quality product,Neutral
+very poor quality,Negative
+amazing quality,Positive
+quality is average,Neutral
+very poor quality,Negative
+excellent product,Positive
+okay for the price,Neutral
+completely disappointed,Negative
+good quality product,Positive
+product is acceptable,Neutral
+very poor quality,Negative
+product was good,Positive
+service was fine,Neutral
+product was bad,Negative
+really good product,Positive
+okay for the price,Neutral
+completely disappointed,Negative
+very good service,Positive
+normal quality product,Neutral
+completely disappointed,Negative
+great experience,Positive
+product is acceptable,Neutral
+service was terrible,Negative
+really good product,Positive
+normal quality product,Neutral
+completely disappointed,Negative
+excellent product,Positive
+product is okay,Neutral
+worst product,Negative
+excellent product,Positive
+product is acceptable,Neutral
+product was bad,Negative
+good quality product,Positive
+normal quality product,Neutral
+not satisfied with the product,Negative
+really good product,Positive
+nothing special about the product,Neutral
+bad service,Negative
+amazing quality,Positive
+quality is average,Neutral
+product was bad,Negative
+great experience,Positive
+product is okay,Neutral
+not satisfied with the product,Negative
+excellent product,Positive
+okay for the price,Neutral
+poor experience,Negative
+product was good,Positive
+product is acceptable,Neutral
+poor experience,Negative
+amazing quality,Positive
+quality is average,Neutral
+product delivered late,Negative
+product quality is good,Positive
+product is okay,Neutral
+poor experience,Negative
+really good product,Positive
+normal quality product,Neutral
+product quality was not good,Negative
+happy with the product,Positive
+nothing special about the product,Neutral
+product delivered late,Negative
+happy with the product,Positive
+product is acceptable,Neutral
+bad service,Negative
+amazing quality,Positive
+okay for the price,Neutral
+very poor quality,Negative
+product was good,Positive
+product is acceptable,Neutral
+bad service,Negative
+happy with the product,Positive
+average experience,Neutral
+service was terrible,Negative
+amazing quality,Positive
+nothing special about the product,Neutral
+completely disappointed,Negative
+really good product,Positive
+service was fine,Neutral
+poor experience,Negative
+amazing quality,Positive
+quality is average,Neutral
+product delivered late,Negative
+very good service,Positive
+low quality,Negative
+good product bad product,Neutral
+bad product good product,Neutral
+"good product , bad product",Neutral
+"bad product , good product",Neutral
+good and bad at the same time,Neutral
+has good qualities but also bad ones,Neutral
+good in some ways bad in others,Neutral
+partly good partly bad,Neutral
+not great not terrible,Neutral
+good price bad quality,Neutral
+bad price good quality,Neutral
+good design bad material,Neutral
+bad delivery good product,Neutral
+good product bad packaging,Neutral
+mixed feelings about this product,Neutral
+has pros and cons,Neutral
+both good and bad,Neutral
+could be better could be worse,Neutral
+satisfactory but not great,Neutral
+decent product with some issues,Neutral
+good features but disappointing overall,Neutral
+not the best not the worst,Neutral
+okay product nothing extraordinary,Neutral
+mediocre product with good and bad parts,Neutral
+good for the price but has drawbacks,Neutral
+works fine but not impressive,Neutral
+acceptable quality mixed experience,Neutral
+average product some good some bad,Neutral
+not bad but not good either,Neutral
+product is okay has both good and bad points,Neutral

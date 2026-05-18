@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    function isAuthenticated() { return request.auth != null; }
+    function isAdmin() { return isAuthenticated() && request.auth.token.email == 'chandrikachandrasekar11@gmail.com'; }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow create: if isAuthenticated();
+      // Allow updates for 'sold' status and vendor trust scores
+      allow update: if isAuthenticated();
+      allow delete: if isAdmin() || (isAuthenticated() && resource.data.vendorId == request.auth.uid);
+    }
+
+    match /orders/{orderId} {
+      allow read, write: if isAuthenticated();
+      allow delete: if isAdmin();
+    }
+    
+    match /users/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+
+    match /vendorReviews/{reviewId} {
+      allow read: if true;
+      allow write: if isAuthenticated();
+      allow delete: if isAdmin();
+    }
+    
+    match /vendors/{vendorId} {
+      allow read: if true;
+      allow write: if isAuthenticated();
+    }
+    
+    match /feedbacks/{feedbackId} {
+      allow read, write: if true;
+    }
+  }
+}
